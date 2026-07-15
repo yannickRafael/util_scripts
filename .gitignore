@@ -1,0 +1,6 @@
+# arduino_cli: docs kept locally, not tracked
+arduino_cli/CONTEXT.md
+arduino_cli/docs/
+
+# arduino_cli: runtime state (per-workspace last sketch)
+arduino_cli/.arduino_last
